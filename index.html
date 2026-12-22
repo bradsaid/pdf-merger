@@ -1,69 +1,222 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-HTJD7MQHRE"></script>
-    <script>
-        window.dataLayer = window.dataLayer || [];
-        function gtag(){dataLayer.push(arguments);}
-        gtag('js', new Date());
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-HTJD7MQHRE"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-HTJD7MQHRE');
+  </script>
 
-        gtag('config', 'G-HTJD7MQHRE');
-    </script>
+  <!-- Google Tag Manager -->
+  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+    new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+    j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+    'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+    })(window,document,'script','dataLayer','GTM-NT2Z4LFS');
+  </script>
+  <!-- End Google Tag Manager -->
 
-    <!-- Google Tag Manager -->
-    <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
-        new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
-        j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-        'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-        })(window,document,'script','dataLayer','GTM-NT2Z4LFS');
-    </script>
-    <!-- End Google Tag Manager -->
-  <link rel="icon" href="favicon.png" type="image/png">
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Free PDF Merger - Combine PDFs Online</title>
-
-  <meta name="description" content="Merge multiple PDFs into one file for free. Fast, secure, client-side processing with no uploads. Drag and drop to combine PDFs easily.">
-  <meta name="keywords" content="merge PDF, combine PDF, free PDF merger, online PDF tool, image to PDF, PDF combiner">
+  <title>Free PDF Merger – Combine PDFs Online</title>
+  <meta name="description" content="Merge PDFs and convert images to PDF in your browser. Free, private, and unlimited — files never leave your device.">
   <meta name="robots" content="index, follow">
   <meta name="author" content="B.A.R.">
-  <link rel="stylesheet" href="styles.css">
-  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7765489985293011"
-     crossorigin="anonymous"></script>  
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.4.120/pdf.min.js"></script>
+  <link rel="canonical" href="https://pdfmergers.com/">
 
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="PDF Mergers">
+  <meta property="og:title" content="Free PDF Merger – Combine PDFs Online">
+  <meta property="og:description" content="Merge PDFs and convert images to PDF in your browser. Files stay on your device.">
+  <meta property="og:url" content="https://pdfmergers.com/">
+  <meta property="og:image" content="https://pdfmergers.com/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Free PDF Merger – Combine PDFs Online">
+  <meta name="twitter:description" content="Merge PDFs and convert images to PDF in your browser. Files stay on your device.">
+  <meta name="twitter:image" content="https://pdfmergers.com/og-image.png">
+
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="stylesheet" href="/styles.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "Free PDF Merger",
+    "url": "https://pdfmergers.com/",
+    "description": "Merge PDF files and convert images to PDF entirely in the browser. Free to use, with no uploads.",
+    "applicationCategory": "UtilitiesApplication",
+    "operatingSystem": "Any",
+    "browserRequirements": "Requires JavaScript. Works in current Chrome, Firefox, Safari, and Edge.",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Is this PDF merger free?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. You can merge PDFs and convert images to PDF at no cost, with no account and no watermark."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Are my files uploaded to a server?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. Merging and conversion happen in your browser with pdf-lib and PDF.js. Your files are not sent to pdfmergers.com or any other server."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is there a file limit?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "You can add up to 20 files in one batch. Very large files depend on your device memory, because processing stays on your computer or phone."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Which image formats can I convert?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "JPG, PNG, WebP, GIF, and BMP images can be turned into PDF pages. You can mix images with existing PDF files in the same queue."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can I merge password-protected PDFs?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Password-protected PDFs cannot be opened by this tool. Remove the password in a PDF reader first, then add the unlocked file."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Does it work on mobile, Mac, and Windows?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. The merger runs in a modern browser on Windows, macOS, Linux, Android, and iPhone or iPad. No software install is required."
+        }
+      }
+    ]
+  }
+  </script>
 </head>
-<body>
-    <!-- Google Tag Manager (noscript) -->
-    <noscript>
-        <iframe src="https://www.googletagmanager.com/ns.html?id=GTM-NT2Z4LFS" height="0" width="0" style="display:none;visibility:hidden"></iframe>
-    </noscript>
-    <!-- End Google Tag Manager (noscript) -->  
-  <h1>Free Online PDF Merger</h1>
-  <h1>&</h1>
-  <h1>Image to PDF</h1>
-  <p>Merge multiple PDF files into one with our easy-to-use tool. Convert image files to PDFs. No software installation, no uploads, fully browser-based. We will not save or look at your files.</p>
+<body data-tool="merge" data-default-filename="merged.pdf">
+  <!-- Google Tag Manager (noscript) -->
+  <noscript>
+    <iframe src="https://www.googletagmanager.com/ns.html?id=GTM-NT2Z4LFS" height="0" width="0" style="display:none;visibility:hidden"></iframe>
+  </noscript>
+  <!-- End Google Tag Manager (noscript) -->
 
+  <header class="site-header">
+    <a class="brand" href="/">PDF Mergers</a>
+    <nav class="site-nav" aria-label="Primary">
+      <a href="/">Merge PDFs</a>
+      <a href="/image-to-pdf/">Image to PDF</a>
+      <a href="/about.html">About</a>
+      <a href="/privacy-policy.html">Privacy Policy</a>
+    </nav>
+  </header>
 
-  <!--input type="file" accept=".pdf" multiple id="file-input"-->
-  <input type="file" accept=".pdf,image/*" multiple id="file-input">
+  <main>
+    <h1>Free PDF Merger – Combine PDFs Online</h1>
+    <p class="lede">Merge multiple PDF files into one document, or turn images into a PDF. Everything runs in your browser, so your files are never uploaded.</p>
 
-  <div id="drop-area" class="drop-area">
-    <span>Drag and drop PDF & Images files here or click to upload</span>
-  </div>
-  <!--ul id="file-list"></ul-->
-  <p id="error" class="error"></p>
-  <button id="mergeButton" onclick="mergeAndDownload()">Merge PDFs</button>
-  <button id="clearButton" onclick="location.reload()" style="background-color: red; color: white;">Clear Queue</button>
+    <section class="tool" aria-labelledby="tool-heading">
+      <h2 id="tool-heading">Merge PDFs and images</h2>
+      <label class="file-label" for="file-input">Choose PDF or image files</label>
+      <input class="visually-hidden" type="file" accept=".pdf,image/*,.jpg,.jpeg,.png,.webp,.gif,.bmp" multiple id="file-input">
+      <div id="drop-area" class="drop-area" role="button" tabindex="0">
+        <span>Drag and drop PDF and image files here, or click to upload</span>
+      </div>
+      <ol id="file-list" class="file-list" aria-label="Files to merge"></ol>
+      <div class="filename-row">
+        <label for="output-filename">Output filename</label>
+        <input type="text" id="output-filename" name="output-filename" placeholder="merged.pdf" autocomplete="off">
+      </div>
+      <p id="error" class="error" role="alert" hidden></p>
+      <div class="actions">
+        <button type="button" id="mergeButton">Merge PDFs</button>
+        <button type="button" id="clearButton">Clear Queue</button>
+      </div>
+    </section>
 
-  <h2>Why Use Our PDF Merger?</h2>
-  <p>Combine up to 20 PDFs quickly and securely. All processing happens in your browser, ensuring your files stay private. Perfect for reports, invoices, or projects.</p>
-  <p>
-    <a href="about.html">About</a> | <a href="privacy-policy.html">Privacy Policy</a>
-  </p>
+    <section>
+      <h2>How to merge PDFs</h2>
+      <ol class="steps">
+        <li><strong>Add your files.</strong> Click the upload area or drop PDF files onto it. You can also add images if you want those pages in the same document.</li>
+        <li><strong>Put them in order.</strong> Drag a file card, or use the earlier and later buttons, until the sequence matches the document you want.</li>
+        <li><strong>Merge and download.</strong> Optionally type a custom filename, then choose Merge PDFs. The combined file downloads to your device.</li>
+      </ol>
+      <p>This is useful for joining a report with its appendix, stacking scanned pages, or collecting invoices into one file before you email them. Because the work happens locally, you can merge documents even when you would rather not send them through an online upload form.</p>
+    </section>
 
-  <script src="https://unpkg.com/pdf-lib@1.17.0/dist/pdf-lib.min.js"></script>
-  <script src="script.js"></script>
+    <section>
+      <h2>Combine images into a PDF</h2>
+      <p>The same tool can convert pictures into PDF pages. Add JPG or PNG photos, screenshots, or scans, then merge them into a single PDF. WebP, GIF, and BMP files are converted in the browser before they are placed on the page. A single image is enough: you do not need a second file just to make a one-page PDF.</p>
+      <p>If you mainly work with photos, the dedicated <a href="/image-to-pdf/">Image to PDF</a> page uses the same private, in-browser converter with copy written for that task.</p>
+    </section>
+
+    <section>
+      <h2>Privacy and security</h2>
+      <p>pdfmergers.com does not receive the files you merge. The page loads PDF libraries into your browser, reads the files you choose, and builds the new PDF on your device. Nothing is stored in an account, and there is no server-side copy to delete later.</p>
+      <p>The site uses Google Analytics 4 and Google Tag Manager to measure visits and button clicks, such as when a merge finishes. Those tools do not receive the contents of your PDFs or images. Read the <a href="/privacy-policy.html">privacy policy</a> for details on analytics cookies.</p>
+    </section>
+
+    <section class="faq">
+      <h2>Frequently asked questions</h2>
+      <details>
+        <summary>Is this PDF merger free?</summary>
+        <p>Yes. You can merge PDFs and convert images to PDF at no cost, with no account and no watermark.</p>
+      </details>
+      <details>
+        <summary>Are my files uploaded to a server?</summary>
+        <p>No. Merging and conversion happen in your browser with pdf-lib and PDF.js. Your files are not sent to pdfmergers.com or any other server.</p>
+      </details>
+      <details>
+        <summary>Is there a file limit?</summary>
+        <p>You can add up to 20 files in one batch. Very large files depend on your device memory, because processing stays on your computer or phone.</p>
+      </details>
+      <details>
+        <summary>Which image formats can I convert?</summary>
+        <p>JPG, PNG, WebP, GIF, and BMP images can be turned into PDF pages. You can mix images with existing PDF files in the same queue.</p>
+      </details>
+      <details>
+        <summary>Can I merge password-protected PDFs?</summary>
+        <p>Password-protected PDFs cannot be opened by this tool. Remove the password in a PDF reader first, then add the unlocked file.</p>
+      </details>
+      <details>
+        <summary>Does it work on mobile, Mac, and Windows?</summary>
+        <p>Yes. The merger runs in a modern browser on Windows, macOS, Linux, Android, and iPhone or iPad. No software install is required.</p>
+      </details>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p><a href="/">Home</a> · <a href="/image-to-pdf/">Image to PDF</a> · <a href="/about.html">About</a> · <a href="/privacy-policy.html">Privacy Policy</a></p>
+  </footer>
+
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.4.120/pdf.min.js"></script>
+  <script defer src="https://unpkg.com/pdf-lib@1.17.0/dist/pdf-lib.min.js"></script>
+  <script defer src="/script.js"></script>
 </body>
 </html>
