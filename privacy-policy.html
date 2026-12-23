@@ -41,6 +41,9 @@
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
   <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png">
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Source+Sans+3:wght@400;600;700&display=swap">
   <link rel="stylesheet" href="/styles.css">
 
   <script type="application/ld+json">
@@ -69,37 +72,56 @@
     <iframe src="https://www.googletagmanager.com/ns.html?id=GTM-NT2Z4LFS" height="0" width="0" style="display:none;visibility:hidden"></iframe>
   </noscript>
 
+  <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
-    <a class="brand" href="/">PDF Mergers</a>
-    <nav class="site-nav" aria-label="Primary">
-      <a href="/">Merge PDFs</a>
-      <a href="/image-to-pdf/">Image to PDF</a>
-      <a href="/about.html">About</a>
-      <a href="/privacy-policy.html">Privacy Policy</a>
-    </nav>
+    <div class="site-shell site-header-inner">
+      <a class="brand" href="/">
+        <img src="/apple-touch-icon.png" width="36" height="36" alt="">
+        PDF Mergers
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="/">Merge PDFs</a>
+        <a href="/image-to-pdf/">Image to PDF</a>
+        <a href="/about.html">About</a>
+        <a href="/privacy-policy.html" aria-current="page">Privacy Policy</a>
+      </nav>
+    </div>
   </header>
 
-  <main>
-    <h1>Privacy Policy</h1>
-    <p>Last updated: December 22, 2026</p>
+  <main id="main" class="site-shell">
+    <section class="hero">
+      <p class="eyebrow">How we handle data</p>
+      <h1>Privacy Policy</h1>
+      <p class="lede">Last updated: December 22, 2026</p>
+    </section>
 
-    <h2>Files you merge or convert</h2>
-    <p>pdfmergers.com is a client-side tool. When you choose PDFs or images, those files are read by your browser and combined with pdf-lib and PDF.js on your device. We do not upload your files to our servers, we do not keep a copy of them, and we cannot open or review their contents.</p>
-    <p>The downloaded PDF is created locally and saved wherever your browser stores downloads. Clearing the queue removes the in-page file list. Closing the tab ends that session.</p>
+    <section class="content-section">
+      <h2>Files you merge or convert</h2>
+      <p>pdfmergers.com is a client-side tool. When you choose PDFs or images, those files are read by your browser and combined with pdf-lib and PDF.js on your device. We do not upload your files to our servers, we do not keep a copy of them, and we cannot open or review their contents.</p>
+      <p>The downloaded PDF is created locally and saved wherever your browser stores downloads. Clearing the queue removes the in-page file list. Closing the tab ends that session.</p>
+    </section>
 
-    <h2>Analytics cookies</h2>
-    <p>We use Google Analytics 4 (measurement ID G-HTJD7MQHRE) and Google Tag Manager (container GTM-NT2Z4LFS) to understand how the site is used. These services may set cookies or collect device and usage data such as pages visited, approximate location, browser type, and events like adding files or completing a merge. Event data can include counts such as how many files were merged. It does not include the contents of your PDFs or images.</p>
-    <p>Google processes this analytics data under its own terms and privacy policy. You can block or delete cookies in your browser settings. You can also use Google’s analytics opt-out tools if you prefer not to be measured.</p>
+    <section class="content-section">
+      <h2>Analytics cookies</h2>
+      <p>We use Google Analytics 4 (measurement ID G-HTJD7MQHRE) and Google Tag Manager (container GTM-NT2Z4LFS) to understand how the site is used. These services may set cookies or collect device and usage data such as pages visited, approximate location, browser type, and events like adding files or completing a merge. Event data can include counts such as how many files were merged. It does not include the contents of your PDFs or images.</p>
+      <p>Google processes this analytics data under its own terms and privacy policy. You can block or delete cookies in your browser settings. You can also use Google’s analytics opt-out tools if you prefer not to be measured.</p>
+    </section>
 
-    <h2>Advertising</h2>
-    <p>This site is associated with a Google AdSense publisher account, and <a href="/ads.txt">ads.txt</a> lists that account. AdSense ad units and the AdSense loader script are not currently enabled on these pages. If ads are turned on later, Google may use cookies to serve and measure advertising, and this policy will be updated to describe that.</p>
+    <section class="content-section">
+      <h2>Advertising</h2>
+      <p>This site is associated with a Google AdSense publisher account, and <a href="/ads.txt">ads.txt</a> lists that account. AdSense ad units and the AdSense loader script are not currently enabled on these pages. If ads are turned on later, Google may use cookies to serve and measure advertising, and this policy will be updated to describe that.</p>
+    </section>
 
-    <h2>Contact</h2>
-    <p>Privacy questions about pdfmergers.com can be sent to the site owner through the contact method listed for this domain.</p>
+    <section class="content-section">
+      <h2>Contact</h2>
+      <p>Privacy questions about pdfmergers.com can be sent to the site owner through the contact method listed for this domain.</p>
+    </section>
   </main>
 
   <footer class="site-footer">
-    <p><a href="/">Back to Home</a> · <a href="/about.html">About</a></p>
+    <div class="site-shell">
+      <p><a href="/">Back to Home</a> · <a href="/about.html">About</a></p>
+    </div>
   </footer>
 </body>
 </html>
