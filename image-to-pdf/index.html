@@ -43,6 +43,9 @@
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
   <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png">
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Source+Sans+3:wght@400;600;700&display=swap">
   <link rel="stylesheet" href="/styles.css">
 
   <script type="application/ld+json">
@@ -128,19 +131,33 @@
     <iframe src="https://www.googletagmanager.com/ns.html?id=GTM-NT2Z4LFS" height="0" width="0" style="display:none;visibility:hidden"></iframe>
   </noscript>
 
+  <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
-    <a class="brand" href="/">PDF Mergers</a>
-    <nav class="site-nav" aria-label="Primary">
-      <a href="/">Merge PDFs</a>
-      <a href="/image-to-pdf/">Image to PDF</a>
-      <a href="/about.html">About</a>
-      <a href="/privacy-policy.html">Privacy Policy</a>
-    </nav>
+    <div class="site-shell site-header-inner">
+      <a class="brand" href="/">
+        <img src="/apple-touch-icon.png" width="36" height="36" alt="">
+        PDF Mergers
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="/">Merge PDFs</a>
+        <a href="/image-to-pdf/" aria-current="page">Image to PDF</a>
+        <a href="/about.html">About</a>
+        <a href="/privacy-policy.html">Privacy Policy</a>
+      </nav>
+    </div>
   </header>
 
-  <main>
-    <h1>Image to PDF Converter</h1>
-    <p class="lede">Turn JPG, PNG, WebP, GIF, or BMP images into a PDF on this page. Conversion happens in your browser, so photos and screenshots are never uploaded.</p>
+  <main id="main" class="site-shell">
+    <section class="hero">
+      <p class="eyebrow">JPG · PNG · WebP · GIF · BMP</p>
+      <h1>Image to PDF Converter</h1>
+      <p class="lede">Turn JPG, PNG, WebP, GIF, or BMP images into a PDF on this page. Conversion happens in your browser, so photos and screenshots are never uploaded.</p>
+      <ul class="trust-list">
+        <li>No uploads</li>
+        <li>Single image OK</li>
+        <li>Works on phone or desktop</li>
+      </ul>
+    </section>
 
     <section class="tool" aria-labelledby="tool-heading">
       <h2 id="tool-heading">Convert images to PDF</h2>
@@ -161,9 +178,9 @@
       </div>
     </section>
 
-    <section>
+    <section class="content-section">
       <h2>How to convert images to PDF</h2>
-      <ol class="steps">
+      <ol class="steps steps-grid">
         <li><strong>Add your pictures.</strong> Choose photos, scans, or screenshots from your device. One image is enough for a single-page PDF.</li>
         <li><strong>Check the order.</strong> Each image becomes its own page. Drag cards or use the move buttons if the sequence is wrong.</li>
         <li><strong>Download the PDF.</strong> Enter an optional filename, then choose Convert to PDF. The file is saved locally.</li>
@@ -171,12 +188,12 @@
       <p>This is handy when a form asks for a PDF but you only have phone photos, or when you want several screenshots in one document. JPG and PNG files are embedded directly when possible. Other browser-supported formats are drawn to a canvas and saved as PNG pages first, which is why WebP downloads from modern sites still work here.</p>
     </section>
 
-    <section>
+    <section class="content-section">
       <h2>Private image conversion</h2>
       <p>Many image-to-PDF websites ask you to upload files to their servers. This converter does the work with JavaScript after the page loads. Your pictures are not stored in an account, and pdfmergers.com does not receive the image bytes. Analytics on this site measure visits and conversion events, not the pictures themselves. See the <a href="/privacy-policy.html">privacy policy</a> for cookie details.</p>
     </section>
 
-    <section class="faq">
+    <section class="content-section faq">
       <h2>Image to PDF FAQ</h2>
       <details>
         <summary>Can I convert a single JPG or PNG to PDF?</summary>
@@ -198,7 +215,9 @@
   </main>
 
   <footer class="site-footer">
-    <p><a href="/">Merge PDFs</a> · <a href="/about.html">About</a> · <a href="/privacy-policy.html">Privacy Policy</a></p>
+    <div class="site-shell">
+      <p><a href="/">Merge PDFs</a> · <a href="/about.html">About</a> · <a href="/privacy-policy.html">Privacy Policy</a></p>
+    </div>
   </footer>
 
   <script defer src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.4.120/pdf.min.js"></script>

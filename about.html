@@ -42,6 +42,9 @@
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
   <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png">
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Source+Sans+3:wght@400;600;700&display=swap">
   <link rel="stylesheet" href="/styles.css">
 
   <script type="application/ld+json">
@@ -70,35 +73,50 @@
     <iframe src="https://www.googletagmanager.com/ns.html?id=GTM-NT2Z4LFS" height="0" width="0" style="display:none;visibility:hidden"></iframe>
   </noscript>
 
+  <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
-    <a class="brand" href="/">PDF Mergers</a>
-    <nav class="site-nav" aria-label="Primary">
-      <a href="/">Merge PDFs</a>
-      <a href="/image-to-pdf/">Image to PDF</a>
-      <a href="/about.html">About</a>
-      <a href="/privacy-policy.html">Privacy Policy</a>
-    </nav>
+    <div class="site-shell site-header-inner">
+      <a class="brand" href="/">
+        <img src="/apple-touch-icon.png" width="36" height="36" alt="">
+        PDF Mergers
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="/">Merge PDFs</a>
+        <a href="/image-to-pdf/">Image to PDF</a>
+        <a href="/about.html" aria-current="page">About</a>
+        <a href="/privacy-policy.html">Privacy Policy</a>
+      </nav>
+    </div>
   </header>
 
-  <main>
-    <h1>About Our Free PDF Merger</h1>
-    <p>pdfmergers.com is a free tool for combining PDF files and turning images into PDFs. You can add up to 20 files, arrange them, and download one document. No software installation is required, and files are processed in your browser.</p>
+  <main id="main" class="site-shell">
+    <section class="hero">
+      <p class="eyebrow">About the tool</p>
+      <h1>About Our Free PDF Merger</h1>
+      <p class="lede">pdfmergers.com is a free tool for combining PDF files and turning images into PDFs. You can add up to 20 files, arrange them, and download one document. No software installation is required, and files are processed in your browser.</p>
+    </section>
 
-    <h2>Why choose this merger?</h2>
-    <ul>
-      <li><strong>Privacy first:</strong> Files stay on your device. They are not uploaded to our servers.</li>
-      <li><strong>Easy to reorder:</strong> Drag file cards, or use the earlier and later buttons, including on a phone or with a keyboard.</li>
-      <li><strong>Free to use:</strong> Merge documents without creating an account.</li>
-      <li><strong>Works in the browser:</strong> Use it on Windows, Mac, Linux, and mobile browsers.</li>
-    </ul>
+    <section class="content-section page-card">
+      <h2>Why choose this merger?</h2>
+      <ul>
+        <li><strong>Privacy first:</strong> Files stay on your device. They are not uploaded to our servers.</li>
+        <li><strong>Easy to reorder:</strong> Drag file cards, or use the earlier and later buttons, including on a phone or with a keyboard.</li>
+        <li><strong>Free to use:</strong> Merge documents without creating an account.</li>
+        <li><strong>Works in the browser:</strong> Use it on Windows, Mac, Linux, and mobile browsers.</li>
+      </ul>
+    </section>
 
-    <h2>Our mission</h2>
-    <p>We want a fast, reliable way to join PDFs for work, school, and personal projects. The merger is built with open-source libraries, including pdf-lib and PDF.js, so the heavy work stays on your machine.</p>
-    <p>You can also convert JPG, PNG, WebP, and other common images on the <a href="/image-to-pdf/">Image to PDF</a> page.</p>
+    <section class="content-section">
+      <h2>Our mission</h2>
+      <p>We want a fast, reliable way to join PDFs for work, school, and personal projects. The merger is built with open-source libraries, including pdf-lib and PDF.js, so the heavy work stays on your machine.</p>
+      <p>You can also convert JPG, PNG, WebP, and other common images on the <a href="/image-to-pdf/">Image to PDF</a> page.</p>
+    </section>
   </main>
 
   <footer class="site-footer">
-    <p><a href="/">Back to Merge PDFs</a> · <a href="/privacy-policy.html">Privacy Policy</a></p>
+    <div class="site-shell">
+      <p><a href="/">Back to Merge PDFs</a> · <a href="/privacy-policy.html">Privacy Policy</a></p>
+    </div>
   </footer>
 </body>
 </html>

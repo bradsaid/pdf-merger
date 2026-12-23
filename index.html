@@ -44,6 +44,9 @@
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
   <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png">
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Source+Sans+3:wght@400;600;700&display=swap">
   <link rel="stylesheet" href="/styles.css">
 
   <script type="application/ld+json">
@@ -127,19 +130,33 @@
   </noscript>
   <!-- End Google Tag Manager (noscript) -->
 
+  <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
-    <a class="brand" href="/">PDF Mergers</a>
-    <nav class="site-nav" aria-label="Primary">
-      <a href="/">Merge PDFs</a>
-      <a href="/image-to-pdf/">Image to PDF</a>
-      <a href="/about.html">About</a>
-      <a href="/privacy-policy.html">Privacy Policy</a>
-    </nav>
+    <div class="site-shell site-header-inner">
+      <a class="brand" href="/">
+        <img src="/apple-touch-icon.png" width="36" height="36" alt="">
+        PDF Mergers
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="/" aria-current="page">Merge PDFs</a>
+        <a href="/image-to-pdf/">Image to PDF</a>
+        <a href="/about.html">About</a>
+        <a href="/privacy-policy.html">Privacy Policy</a>
+      </nav>
+    </div>
   </header>
 
-  <main>
-    <h1>Free PDF Merger – Combine PDFs Online</h1>
-    <p class="lede">Merge multiple PDF files into one document, or turn images into a PDF. Everything runs in your browser, so your files are never uploaded.</p>
+  <main id="main" class="site-shell">
+    <section class="hero">
+      <p class="eyebrow">Private · Free · In your browser</p>
+      <h1>Free PDF Merger – Combine PDFs Online</h1>
+      <p class="lede">Merge multiple PDF files into one document, or turn images into a PDF. Everything runs in your browser, so your files are never uploaded.</p>
+      <ul class="trust-list">
+        <li>No uploads</li>
+        <li>No account</li>
+        <li>Up to 20 files</li>
+      </ul>
+    </section>
 
     <section class="tool" aria-labelledby="tool-heading">
       <h2 id="tool-heading">Merge PDFs and images</h2>
@@ -160,9 +177,9 @@
       </div>
     </section>
 
-    <section>
+    <section class="content-section">
       <h2>How to merge PDFs</h2>
-      <ol class="steps">
+      <ol class="steps steps-grid">
         <li><strong>Add your files.</strong> Click the upload area or drop PDF files onto it. You can also add images if you want those pages in the same document.</li>
         <li><strong>Put them in order.</strong> Drag a file card, or use the earlier and later buttons, until the sequence matches the document you want.</li>
         <li><strong>Merge and download.</strong> Optionally type a custom filename, then choose Merge PDFs. The combined file downloads to your device.</li>
@@ -170,19 +187,19 @@
       <p>This is useful for joining a report with its appendix, stacking scanned pages, or collecting invoices into one file before you email them. Because the work happens locally, you can merge documents even when you would rather not send them through an online upload form.</p>
     </section>
 
-    <section>
+    <section class="content-section">
       <h2>Combine images into a PDF</h2>
       <p>The same tool can convert pictures into PDF pages. Add JPG or PNG photos, screenshots, or scans, then merge them into a single PDF. WebP, GIF, and BMP files are converted in the browser before they are placed on the page. A single image is enough: you do not need a second file just to make a one-page PDF.</p>
       <p>If you mainly work with photos, the dedicated <a href="/image-to-pdf/">Image to PDF</a> page uses the same private, in-browser converter with copy written for that task.</p>
     </section>
 
-    <section>
+    <section class="content-section">
       <h2>Privacy and security</h2>
       <p>pdfmergers.com does not receive the files you merge. The page loads PDF libraries into your browser, reads the files you choose, and builds the new PDF on your device. Nothing is stored in an account, and there is no server-side copy to delete later.</p>
       <p>The site uses Google Analytics 4 and Google Tag Manager to measure visits and button clicks, such as when a merge finishes. Those tools do not receive the contents of your PDFs or images. Read the <a href="/privacy-policy.html">privacy policy</a> for details on analytics cookies.</p>
     </section>
 
-    <section class="faq">
+    <section class="content-section faq">
       <h2>Frequently asked questions</h2>
       <details>
         <summary>Is this PDF merger free?</summary>
@@ -212,7 +229,9 @@
   </main>
 
   <footer class="site-footer">
-    <p><a href="/">Home</a> · <a href="/image-to-pdf/">Image to PDF</a> · <a href="/about.html">About</a> · <a href="/privacy-policy.html">Privacy Policy</a></p>
+    <div class="site-shell">
+      <p><a href="/">Home</a> · <a href="/image-to-pdf/">Image to PDF</a> · <a href="/about.html">About</a> · <a href="/privacy-policy.html">Privacy Policy</a></p>
+    </div>
   </footer>
 
   <script defer src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.4.120/pdf.min.js"></script>
